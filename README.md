@@ -123,6 +123,13 @@ Random Forest Regressor achieved the best performance with:
 🚀 [Click Here to Try the Application](https://khushigithub1-car-price-prediction-app-euph6m.streamlit.app/)
 ---
 
+
+![](images/car_dashboard.png)
+
+---
+
+
+
 ## 🛠️ Technologies Used
 
 * Python
