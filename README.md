@@ -1,4 +1,4 @@
-# 🚗 Car Price Prediction Using Machine Learning
+# 🚗 Car Price Prediction | Machine Learning & Streamlit Deployment
 
 ##  Project Overview
 
@@ -16,6 +16,12 @@ The project demonstrates a complete Machine Learning workflow, including data pr
 * Build regression models for car price prediction.
 * Compare model performance using evaluation metrics.
 * Deploy the best-performing model using Streamlit.
+
+---
+
+## 🔄 Project Workflow
+
+Data Collection → Data Cleaning → Exploratory Data Analysis → Feature Engineering → Data Preprocessing → Model Training → Model Evaluation → Streamlit Deployment
 
 ---
 
@@ -84,6 +90,13 @@ The following analyses were performed:
 | Linear Regression       | 156,932.40 | 403,138.54 |   0.4955 |
 | Random Forest Regressor | 149,739.44 | 394,210.44 |   0.5176 |
 
+## 📊 Key Findings
+
+- Random Forest Regressor outperformed Linear Regression.
+- The model achieved an R² Score of 0.5176.
+- Vehicle age, ownership history, and kilometers driven were important factors influencing car prices.
+- The deployed Streamlit application enables real-time price prediction.
+
 ### 🏆 Best Model
 
 Random Forest Regressor achieved the best performance with:
@@ -103,17 +116,11 @@ Random Forest Regressor achieved the best performance with:
 * Fuel type impacts customer preference and resale value.
 
 ---
-
 ## 🌐 Live Demo
 
-**Streamlit Application:**
+[![Streamlit App](https://img.shields.io/badge/Live-Demo-brightgreen)](https://khushigithub1-car-price-prediction-app-euph6m.streamlit.app/)
 
-👉 Coming Soon
-
-After deployment, replace the above line with:
-
-https://your-streamlit-app-url.streamlit.app
-
+🚀 [Click Here to Try the Application](https://khushigithub1-car-price-prediction-app-euph6m.streamlit.app/)
 ---
 
 ## 🛠️ Technologies Used
@@ -147,6 +154,11 @@ https://your-streamlit-app-url.streamlit.app
 * CarDekho Dataset
 
 ---
+
+## 📬 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/akanksha-srivastava-20a43623b
+- GitHub: https://github.com/khushigithub1
 
 ## 👩‍💻 Author
 
